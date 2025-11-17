@@ -1,0 +1,155 @@
+/* Reset and base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 2.5rem 3rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    max-width: 420px;
+    width: 90%;
+}
+
+/* Title */
+h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    letter-spacing: 1px;
+}
+
+/* Choice buttons */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.choice {
+    background: #ffcc00;
+    color: #222;
+    border: none;
+    padding: 0.8rem 1.4rem;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.choice:hover {
+    background: #ffd633;
+    transform: scale(1.05);
+}
+
+/* Feedback and score text */
+.game-info {
+    margin-bottom: 1.5rem;
+}
+
+.feedback {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    opacity: 0.9;
+}
+
+.result {
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+}
+
+.score {
+    font-size: 0.95rem;
+    opacity: 0.8;
+}
+
+/* Bottom actions */
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* Retry button */
+.retry {
+    background: #fff;
+    color: #222;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.retry:hover {
+    background: #f2f2f2;
+    transform: scale(1.05);
+}
+
+/* Back link */
+.back {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+}
+
+.back:hover {
+    opacity: 1;
+}
+
+/* Start & choice buttons share the same yellow look */
+#startButton,
+.choice {
+    background: #ffcc00;
+    color: #222;
+    border: none;
+    padding: 0.8rem 1.4rem;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hover effect for both */
+#startButton:hover,
+.choice:hover {
+    background: #ffd633;
+    transform: scale(1.05);
+}
+
+/* Retry button stays white */
+.retry {
+    background: #fff;
+    color: #222;
+    border: none;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.retry:hover {
+    background: #f2f2f2;
+    transform: scale(1.05);
+}
